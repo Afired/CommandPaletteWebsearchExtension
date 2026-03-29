@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WebsearchExtension (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "WebsearchExtension (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

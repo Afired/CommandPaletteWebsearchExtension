@@ -1,0 +1,18 @@
+# Build results
+bin/
+obj/
+build/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docsettings.user
+*.suo
+
+# JetBrains
+.idea/
+*.DotSettings.user
+
+# For now ignore unused local assets
+Assets/
